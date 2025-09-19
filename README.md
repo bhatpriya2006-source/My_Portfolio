@@ -1,0 +1,1 @@
+An enthusiastic 2nd year CSE student currently learning Java and Web Designing , working toward proficiency , seeking an internship to develop technical skills in software development , contribute to innovative projects , and gain hands-on experience applying theoretical knowlwdge to real world problems
